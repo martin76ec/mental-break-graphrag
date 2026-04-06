@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.venv
+chroma_data
+.DS_Store
+__pycache__
+*.pl
+.env
+grafana_data
+.markdown
