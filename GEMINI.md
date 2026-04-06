@@ -8,6 +8,8 @@
 6. Environment variable validation should be centralized in the environment provider (e.g., `src/constants/env.py`) and not repeated in other modules.
 7. Avoid comments
 8. For models and connection settings search inside src/providers/envs.py
+9. Always cache llm responses
+10. consider that every run should be done using the make script run which executes main.py
 
 # Stack aim
 
