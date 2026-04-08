@@ -9,7 +9,7 @@ NEO4J_USER = "neo4j"
 NEO4J_PASSWORD = "password"
 ```
 
-# Message to google
+# Message for google
 
 Gemini is really bad writing code.
 Please, fix it.
