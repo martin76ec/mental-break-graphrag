@@ -17,3 +17,6 @@ __pycache__
 .env
 grafana_data
 .markdown
+*.db
+*.bak
+failures.md
